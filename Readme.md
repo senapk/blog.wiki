@@ -15,7 +15,7 @@
 - [03.1 Queimada V1 chamada recursiva](base/0003/Readme.md#qxcode)
 - [03.4 Mat Gerando um matriz aleatória](base/0006/Readme.md#qxcode)
 - [03.5 Mat Visualizando mat com xpaint](base/0015/Readme.md#qxcode)
-- [04.1 Labirinto Criando com Recursão](base/0010/Readme.md#qxcode)
+- [04.1 Labirinto Criando com Recursão](base/0010/Readme)
 - [04.1 Labirinto Criando com Recursão video](base/0038/Readme.md#qxcode)
 - [08.6 Sort Visualizando ordenação](base/0039/Readme.md#qxcode)
 - [20.0 Exemplos  Lista dupla com shared_ptr](base/0043/Readme.md#qxcode)
