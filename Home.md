@@ -1,6 +1,6 @@
 [[Welcome]] to the [[blog]] wiki!
 
-[blog](blog.md)
+[blog](blog)
 
 
 
