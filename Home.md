@@ -2,6 +2,8 @@
 
 [blog](blog)
 
+[inside](./teste/inside)
+
 
 
 [link to yoda](yoda.jpg)
